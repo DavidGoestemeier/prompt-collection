@@ -1,0 +1,1 @@
+A collection of prompts I use to speed up recurring tasks
